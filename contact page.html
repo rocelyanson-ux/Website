@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aureum Collection | Contact Us</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 1. HEADER & NAVIGATION -->
+    <header class="site-header">
+      <nav class="navbar">
+        <div class="brand">
+          <img src="images/A.png" alt="Aureum Logo" class="nav-logo" />
+          <span class="brand-name">AUREUM</span>
+        </div>
+        <div class="nav-links">
+          <a href="welcome page.html">HOME</a>
+          <a href="about page.html">ABOUT US</a>
+          <a href="product page.html">PRODUCTS</a>
+          <a href="gallery page.html">GALLERY</a>
+          <a href="contact page.html" class="active">CONTACT US</a>
+        </div>
+        <a href="index.html#register" class="btn-outline-nav">REGISTER NOW</a>
+      </nav>
+    </header>
+
+    <!-- 2. PAGE HEADING SECTION -->
+    <div class="page-banner">
+      <span class="sub-caption">GET IN TOUCH</span>
+      <h1>Contact Aureum</h1>
+      <p>
+        Our dedicated automotive advisors are here to answer your questions
+        regarding inventory, private viewings, or custom vehicle requests.
+      </p>
+    </div>
+
+    <!-- 3. CONTACT FORM & INFORMATION SECTION -->
+    <main class="contact-section">
+      <div class="contact-grid">
+        <!-- Left Side: Information Card -->
+        <div class="contact-info-card">
+          <span class="sub-caption">OUR SHOWROOM</span>
+          <h2>Direct Details</h2>
+          <p>
+            Visit our showroom or connect directly with our luxury consultation
+            team.
+          </p>
+
+          <ul class="contact-details">
+            <li>
+              <span class="icon">&#128205;</span>
+              <div>
+                <strong>SHOWROOM ADDRESS</strong>
+                100 Aureum Boulevard, Executive Suite 12
+              </div>
+            </li>
+            <li>
+              <span class="icon">&#128222;</span>
+              <div>
+                <strong>PHONE DIRECT</strong>
+                +1 (800) 555-0199
+              </div>
+            </li>
+            <li>
+              <span class="icon">&#9993;</span>
+              <div>
+                <strong>EMAIL INQUIRIES</strong>
+                contact@aureumcollection.com
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right Side: Complete Form -->
+        <div class="form-container">
+          <span class="sub-caption">SEND A MESSAGE</span>
+          <h2>Inquire Today</h2>
+          <p>
+            Fill out the form below and an advisor will reach out to you within
+            24 hours.
+          </p>
+
+          <form action="#" method="post">
+            <!-- Text Input: Name -->
+            <div class="form-group">
+              <label for="contact-name">FULL NAME</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="contact-name"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+
+            <!-- Email Input -->
+            <div class="form-group">
+              <label for="contact-email">EMAIL ADDRESS</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="contact-email"
+                placeholder="example@gmail.com"
+                required
+              />
+            </div>
+
+            <!-- Tel Input: Phone -->
+            <div class="form-group">
+              <label for="contact-phone">PHONE NUMBER</label>
+              <input
+                type="tel"
+                id="contact-phone"
+                name="contact-phone"
+                placeholder="+1 (555) 000-0000"
+                required
+              />
+            </div>
+
+            <!-- Dropdown Select -->
+            <div class="form-group">
+              <label for="service-select">INTERESTED SERVICE / VEHICLE</label>
+              <select id="service-select" name="service-select" required>
+                <option value="" disabled selected>
+                  -- Select an option --
+                </option>
+                <option value="hypercar">Hypercar Sourcing</option>
+                <option value="classic">Classic Collection</option>
+                <option value="viewing">Private Showroom Visit</option>
+                <option value="consignment">Vehicle Consignment</option>
+              </select>
+            </div>
+
+            <!-- Radio Buttons -->
+            <div class="form-group">
+              <label>PREFERRED CONTACT METHOD</label>
+              <div class="radio-group">
+                <label
+                  ><input
+                    type="radio"
+                    name="preferred-contact"
+                    value="email"
+                    checked
+                  />
+                  Email</label
+                >
+                <label
+                  ><input type="radio" name="preferred-contact" value="phone" />
+                  Phone Call</label
+                >
+              </div>
+            </div>
+
+            <!-- Checkboxes -->
+            <div class="form-group">
+              <label>SUBSCRIPTION OPTIONS</label>
+              <div class="checkbox-group">
+                <label
+                  ><input
+                    type="checkbox"
+                    name="subscribe-catalog"
+                    value="yes"
+                  />
+                  Receive Monthly Catalog</label
+                >
+              </div>
+            </div>
+
+            <!-- Textarea Message -->
+            <div class="form-group">
+              <label for="contact-message">YOUR MESSAGE</label>
+              <textarea
+                id="contact-message"
+                name="contact-message"
+                rows="4"
+                placeholder="How can our team assist you?"
+                required
+              ></textarea>
+            </div>
+
+            <!-- Submit & Reset Actions -->
+            <div class="form-actions">
+              <button type="submit" class="btn-gold-submit">
+                SEND MESSAGE
+              </button>
+              <button type="reset" class="btn-reset">RESET</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <!-- 4. FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <h2>AUREUM</h2>
+          <p>AUTOMOTIVE EXCELLENCE</p>
+
+          <h3>Developer: Yanson, Rocel Joy</h3>
+          <h3>10 - Gomez</h3>
+        </div>
+
+        <div class="footer-links">
+          <h4>QUICK LINKS</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-social">
+          <h4>SOCIAL MEDIA</h4>
+          <div class="social-links">
+            <a href="https://www.facebook.com"
+              ><img src="images/facebook.jpg" alt="Facebook"
+            /></a>
+            <a href="https://www.instagram.com"
+              ><img src="images/insta.jpg" alt="Instagram"
+            /></a>
+            <a href="https://www.tiktok.com"
+              ><img src="images/tiktok.jpg" alt="TikTok"
+            /></a>
+            <a href="https://www.gmail.com"
+              ><img src="images/Gmail logo.jpg" alt="Gmail"
+            /></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aureum Collection. All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
